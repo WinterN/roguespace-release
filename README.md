@@ -2,4 +2,4 @@
 
 Build generada automáticamente; no editar a mano. Se juega en https://wintern.github.io/roguespace-release/
 
-Commit de origen: `ead8b28` — Merge pull request #18 from WinterN/claude/project-thread-qkuzv2
+Commit de origen: `3d3223c` — Merge pull request #23 from WinterN/claude/project-thread-ofgsop
